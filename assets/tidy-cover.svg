@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="3" height="3" fill="#795994"/>
+    </pattern>
+    <path id="folder" d="M0 0h80v10h10v10h120v10h10v120h-10v10H0v-10h-10V10H0Z"/>
+    <path id="star" d="M0-15h6v10h10v6H6v10H0V1h-10v-6H0Z"/>
+  </defs>
+  <rect width="640" height="360" fill="#261b40"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <g fill="#b794fa">
+    <use href="#star" x="146" y="106"/><use href="#star" x="515" y="213"/>
+    <use href="#folder" x="252" y="63" stroke="#120e23" stroke-width="8"/>
+    <use href="#folder" x="223" y="93" fill="#ffac69" stroke="#120e23" stroke-width="8"/>
+  </g>
+  <use href="#folder" x="194" y="123" fill="#52ff9a" stroke="#120e23" stroke-width="8"/>
+  <path fill="#044631" d="M190 260h220v12H190zM400 156h10v110h-10z"/>
+  <path fill="#021811" d="M235 195h12v10h18v10h65v-10h18v-10h12v18h-12v10h9v12h-14v-10h-14v11h-11v-10h-15v14h-12v-14h-16v10h-11v-11h-14v10h-14v-12h9v-10h-10z"/>
+  <g fill="#fff5c8"><use href="#star" x="463" y="103"/><use href="#star" x="131" y="245"/></g>
+</svg>

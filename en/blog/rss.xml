@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Finidi · Blog</title><link>https://itsfinidi.github.io/en/blog/</link><language>en</language>
+<description>From the blog · Finidi</description>
+<item><title>Donostia after dark</title>
+          <link>https://itsfinidi.github.io/en/blog/voxel-studio/</link><guid>https://itsfinidi.github.io/en/blog/voxel-studio/</guid><category>Design</category>
+          <description>Switch off the sun in Voxel Studio. Watch what happens to the two little boxes by the water.</description>
+          <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate></item><item><title>Hiding isn’t deleting</title>
+          <link>https://itsfinidi.github.io/en/blog/opencode-tidy/</link><guid>https://itsfinidi.github.io/en/blog/opencode-tidy/</guid><category>Development</category>
+          <description>A project is finished. Six weeks later, you need one sentence from an old conversation.</description>
+          <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate></item><item><title>How big is a vote on a map?</title>
+          <link>https://itsfinidi.github.io/en/blog/29n/</link><guid>https://itsfinidi.github.io/en/blog/29n/</guid><category>Data</category>
+          <description>A hillside can take up half the map. A busy street can disappear under the tip of your finger.</description>
+          <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>

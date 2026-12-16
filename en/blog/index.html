@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Finidi</title>
+<link rel="alternate" hreflang="en" href="/en/blog/"><link rel="alternate" hreflang="es" href="/es/blog/">
+<link rel="alternate" type="application/rss+xml" title="Finidi · Blog (en)" href="/en/blog/rss.xml">
+<link rel="icon" href="/assets/finidi-icono-32.png">
+<script>try { if (localStorage.theme === "light") document.documentElement.dataset.theme = "light" } catch {}</script>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/details.css">
+<script type="module" src="/assets/scene.js"></script><script type="module" src="/assets/motion.js"></script><script type="module" src="/assets/blog.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="/en/" aria-label="Finidi">
+    <img src="/assets/finidi-sobre-oscuro.png" alt="">
+    <img src="/assets/finidi-sobre-claro.png" alt="">
+  </a>
+  <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
+  <nav id="nav"><a href="/en/#projects">Work</a><a href="/en/#services">Services</a><a href="/en/blog/">Blog</a><a href="/en/#about">About</a><a class="cta" href="/en/contact/">Let’s talk</a></nav>
+  <div class="languages"><a href="/en/blog/" hreflang="en" lang="en" aria-current="page">EN</a> / <a href="/es/blog/" hreflang="es" lang="es">ES</a></div>
+  <button id="theme" aria-pressed="false" aria-label="Light theme" title="Light theme"></button>
+</header>
+<main id="main"><div class="wrap journal archive">
+      <div class="journal-nav"><h1>Blog<span>.</span></h1><a href="rss.xml">RSS</a><button id="pause" aria-label="Pause animation" title="Pause animation" aria-pressed="false"></button></div>
+      <form hidden role="search">
+        <label>Search articles<input type="search"></label>
+        <select aria-label="All categories"><option value="">All categories</option><option>Data</option><option>Design</option><option>Development</option></select>
+        <button type="reset">Reset filters</button>
+      </form>
+      <div role="status" data-empty="No articles found. Try another search or reset the filters."></div>
+      <div class="stories cards"><a href="/en/blog/voxel-studio/" class="story-card" data-category="Design">
+              <div class="cover"><img src="/assets/donostia-night.webp" alt=""></div>
+              <div><small>Design · Voxel Studio</small>
+              <strong>Donostia after dark</strong><p>Switch off the sun in Voxel Studio. Watch what happens to the two little boxes by the water.</p>
+              <div class="byline"><time datetime="2026-12-15">15 Dec 2026</time> · 1 min read<span aria-hidden="true">↗</span></div></div></a><a href="/en/blog/opencode-tidy/" class="story-card" data-category="Development">
+              <div class="cover"><img src="/assets/tidy-cover.svg" alt=""></div>
+              <div><small>Development · OpenCode Tidy</small>
+              <strong>Hiding isn’t deleting</strong><p>A project is finished. Six weeks later, you need one sentence from an old conversation.</p>
+              <div class="byline"><time datetime="2026-12-15">15 Dec 2026</time> · 1 min read<span aria-hidden="true">↗</span></div></div></a><a href="/en/blog/29n/" class="story-card" data-category="Data">
+              <div class="cover"><img src="/assets/29n-cover.webp" alt=""></div>
+              <div><small>Data · 29-N</small>
+              <strong>How big is a vote on a map?</strong><p>A hillside can take up half the map. A busy street can disappear under the tip of your finger.</p>
+              <div class="byline"><time datetime="2026-12-15">15 Dec 2026</time> · 1 min read<span aria-hidden="true">↗</span></div></div></a></div>
+    </div></main>
+<footer class="wrap"><a href="/en/contact/">Let’s talk</a>
+<a href="https://github.com/itsfinidi">GitHub</a>
+<a href="https://x.com/itsfinidi">X · @itsfinidi</a></footer>
+</body></html>
