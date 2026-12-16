@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-<title>Finidi · Blog</title><link>https://itsfinidi.github.io/es/blog/</link><language>es</language>
+<title>Finidi · Blog</title><link>https://itsfinidi.com/es/blog/</link><language>es</language>
 <description>En el blog · Finidi</description>
 <item><title>Cuando cae la noche en Donostia</title>
-          <link>https://itsfinidi.github.io/es/blog/voxel-studio/</link><guid>https://itsfinidi.github.io/es/blog/voxel-studio/</guid><category>Diseño</category>
+          <link>https://itsfinidi.com/es/blog/voxel-studio/</link><guid>https://itsfinidi.com/es/blog/voxel-studio/</guid><category>Diseño</category>
           <description>Apaga el sol en Voxel Studio. Fíjate en lo que les pasa a las dos cajitas junto al agua.</description>
           <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate></item><item><title>Ocultar no es borrar</title>
-          <link>https://itsfinidi.github.io/es/blog/opencode-tidy/</link><guid>https://itsfinidi.github.io/es/blog/opencode-tidy/</guid><category>Desarrollo</category>
+          <link>https://itsfinidi.com/es/blog/opencode-tidy/</link><guid>https://itsfinidi.com/es/blog/opencode-tidy/</guid><category>Desarrollo</category>
           <description>Terminas un proyecto. Seis semanas después necesitas una frase de una conversación antigua.</description>
           <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate></item><item><title>¿Cuánto ocupa un voto en el mapa?</title>
-          <link>https://itsfinidi.github.io/es/blog/29n/</link><guid>https://itsfinidi.github.io/es/blog/29n/</guid><category>Datos</category>
+          <link>https://itsfinidi.com/es/blog/29n/</link><guid>https://itsfinidi.com/es/blog/29n/</guid><category>Datos</category>
           <description>Una ladera puede ocupar medio mapa. Una calle llena de gente puede desaparecer bajo la yema del dedo.</description>
           <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>
